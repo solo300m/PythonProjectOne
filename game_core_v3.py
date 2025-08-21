@@ -1,4 +1,5 @@
 import numpy as np
+
 def game_core_v3(number: int=1) -> int:
     """
     Args:
@@ -13,7 +14,9 @@ def game_core_v3(number: int=1) -> int:
     random_number = np.random.randint(1,101)
     low_level = 1
     hight_level = 100
-    while True: 
+    
+    while True:
+         
         if random_number > number and random_number != 2:
             count += 1
             hight_level = random_number
@@ -44,8 +47,7 @@ def score_game(random_predict) -> int:
     Returns:
         int: среднее количество попыток
     """
-    count_ls = []
-    #np.random.seed(1)  # фиксируем сид для воспроизводимости
+    count_ls = []    
     random_array = np.random.randint(1, 101, size=(10000))  # загадали список чисел
 
     for number in random_array:
